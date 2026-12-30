@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@color/bg" android:padding="16dp">
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+<TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="⏰ یادآور وظایف" android:textColor="@color/goldLight" android:textSize="26sp" android:textStyle="bold" android:gravity="center"/>
+<TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="ثبت وظیفه با تاریخ خورشیدی و ساعت تهران" android:textColor="#FFFFFF" android:gravity="center" android:layout_marginBottom="14dp"/>
+<EditText android:id="@+id/titleInput" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="عنوان وظیفه…" android:background="@drawable/bg_input" android:padding="14dp" android:singleLine="true"/>
+<Button android:id="@+id/dateBtn" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:text="انتخاب تاریخ و ساعت" android:background="@drawable/bg_btn" android:textColor="@color/navy"/>
+<TextView android:id="@+id/dateLabel" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="#FFFFFF" android:layout_marginTop="8dp"/>
+<TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="تکرار روزانه:" android:textColor="@color/goldLight" android:layout_marginTop="10dp"/>
+<RadioGroup android:id="@+id/repeatGroup" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+<RadioButton android:id="@+id/rNone" android:text="بدون تکرار" android:textColor="#FFFFFF" android:checked="true"/>
+<RadioButton android:id="@+id/r7" android:text="۱ هفته" android:textColor="#FFFFFF"/>
+<RadioButton android:id="@+id/r30" android:text="۱ ماه" android:textColor="#FFFFFF"/>
+<RadioButton android:id="@+id/r90" android:text="۳ ماه" android:textColor="#FFFFFF"/>
+</RadioGroup>
+<Button android:id="@+id/addBtn" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:text="+ ثبت وظیفه" android:background="@drawable/bg_btn" android:textColor="@color/navy" android:textSize="18sp"/>
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginTop="16dp">
+<Button android:id="@+id/fAll" android:layout_width="0dp" android:layout_weight="1" android:text="همه" android:background="@drawable/bg_btn" android:textColor="@color/navy"/>
+<Button android:id="@+id/fUpcoming" android:layout_width="0dp" android:layout_weight="1" android:text="سررسید نشده" android:background="@drawable/bg_input"/>
+<Button android:id="@+id/fOverdue" android:layout_width="0dp" android:layout_weight="1" android:text="انجام نشده" android:background="@drawable/bg_input"/>
+<Button android:id="@+id/fDone" android:layout_width="0dp" android:layout_weight="1" android:text="انجام شده" android:background="@drawable/bg_input"/>
+</LinearLayout>
+<Button android:id="@+id/deleteBtn" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:text="🗑 حذف وظیفه‌های انتخاب‌شده" android:backgroundTint="#C0392B" android:textColor="#FFFFFF"/>
+<LinearLayout android:id="@+id/list" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:layout_marginTop="10dp"/>
+</LinearLayout></ScrollView>
